@@ -119,7 +119,12 @@
   topic: Legal Frameworks for AI
   sub: "* Guest lectures by Sanne Vrijenhoek and Ljubiša Metikoš"
   readings:
-    - title: TBA
+    - title: "Algorithmic Unfairness through the Lens of EU Non-Discrimination Law: Or Why the Law is not a Decision Tree by Weerts et al. "
+      url: https://dl.acm.org/doi/abs/10.1145/3593013.3594044
+    - title: "A Right to Constructive Optimization: A Public Interest Approach to Recommender Systems in the Digital Services Act: L. Naudts et al. by Naudts et al"
+      url: https://link.springer.com/article/10.1007/s10603-025-09586-1
+    - title: "An Interdisciplinary Toolbox for Researching the AI-Act by Ljubiša Metikoš"
+      url: https://verfassungsblog.de/an-interdisciplinary-toolbox-for-researching-the-ai-act/
 
 - week: 6
   date: 4 Dec
