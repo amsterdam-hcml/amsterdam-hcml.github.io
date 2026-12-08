@@ -150,7 +150,9 @@
 - week: 7
   date: 8 Dec
   topic: ML for social good
+  slides: https://docs.google.com/presentation/d/1aOoHpXeKB81iz_ceQrpKwHdqvNwA82v4fzoztJQR49Q/edit?usp=sharing
   sub: "+ exam review"
+  sub_url: https://canvas.uva.nl/courses/59847/files/16688594?module_item_id=3178085
   readings:
     - title: "Introduction chapter of AI for Social Impact"
       url: https://ai4sibook.org/
